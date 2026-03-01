@@ -9,8 +9,8 @@ describe('extensions utils', () => {
     ];
 
     const next = toggleExtensionEnabledById(items, '2');
-    expect(next[0].enabled).toBe(true);
-    expect(next[1].enabled).toBe(true);
+    expect(next[0]?.enabled).toBe(true);
+    expect(next[1]?.enabled).toBe(true);
   });
 
   it('sanitizes extension path', () => {

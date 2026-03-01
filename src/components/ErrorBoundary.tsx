@@ -19,11 +19,11 @@ export class ErrorBoundary extends React.Component<Props, State> {
     return { hasError: true };
   }
 
-  public componentDidCatch(error: Error, errorInfo: React.ErrorInfo): void {
+  public override componentDidCatch(error: Error, errorInfo: React.ErrorInfo): void {
     logError('renderer', 'ErrorBoundary captured renderer exception', { error, errorInfo });
   }
 
-  public render(): React.ReactNode {
+  public override render(): React.ReactNode {
     if (this.state.hasError) {
       return (
         <main style={{ padding: '2rem', color: '#fff', background: '#151a24', minHeight: '100vh' }}>

@@ -129,10 +129,6 @@ interface ElectronApi {
   exportDiagnostics: () => Promise<{ ok: boolean; message: string }>;
 }
 
-declare global {
-  interface Window {
-    electronAPI: ElectronApi;
-  }
+interface Window {
+  electronAPI: ElectronApi;
 }
-
-export {};
