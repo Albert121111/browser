@@ -1,0 +1,59 @@
+:root {
+  --bg-0: #05050d;
+  --bg-1: #0b0c18;
+  --bg-2: #11132a;
+
+  --glass-0: rgba(16, 18, 40, 0.55);
+  --glass-1: rgba(26, 30, 63, 0.5);
+  --glass-2: rgba(10, 12, 24, 0.45);
+
+  --stroke-0: rgba(255, 255, 255, 0.08);
+  --stroke-1: rgba(255, 255, 255, 0.12);
+  --stroke-2: rgba(138, 123, 255, 0.22);
+
+  --text-0: rgba(255, 255, 255, 0.92);
+  --text-1: rgba(255, 255, 255, 0.72);
+  --text-2: rgba(255, 255, 255, 0.48);
+  --text-inv: rgba(10, 10, 18, 0.92);
+
+  --accent-blue: #8a7bff;
+  --accent-blue-2: #b7acf8;
+  --accent-pink: #fb6a87;
+  --accent-pink-2: #fc8096;
+  --accent-yellow: #ffc857;
+
+  --grad-neon: linear-gradient(90deg, rgba(138, 123, 255, 0.95), rgba(251, 106, 135, 0.9));
+  --grad-neon-soft: linear-gradient(90deg, rgba(138, 123, 255, 0.4), rgba(251, 106, 135, 0.32));
+  --grad-border: linear-gradient(180deg, rgba(138, 123, 255, 0.75), rgba(251, 106, 135, 0.55));
+
+  --blur-sm: 10px;
+  --blur-md: 16px;
+  --blur-lg: 22px;
+
+  --r-sm: 12px;
+  --r-md: 18px;
+  --r-lg: 24px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  --shadow-soft: 0 12px 40px rgba(0, 0, 0, 0.45);
+  --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.4);
+  --shadow-glow-blue: 0 0 28px rgba(138, 123, 255, 0.28);
+  --shadow-glow-pink: 0 0 26px rgba(251, 106, 135, 0.2);
+
+  --fs-12: 12px;
+  --fs-14: 14px;
+  --fs-16: 16px;
+  --fs-18: 18px;
+  --fs-24: 24px;
+  --fs-32: 32px;
+  --fs-72: 72px;
+
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+}
