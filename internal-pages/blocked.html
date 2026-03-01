@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blocked page</title>
+    <style>
+      body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 32px; color: #1d1f23; }
+      code { background: #f4f4f6; padding: 2px 6px; border-radius: 4px; }
+      button { margin-top: 16px; padding: 8px 14px; }
+    </style>
+  </head>
+  <body>
+    <h1 id="title">Access blocked</h1>
+    <p id="subtitle">This page was blocked by parental control rules.</p>
+    <p><strong id="urlLabel">URL:</strong> <code id="url">—</code></p>
+    <p><strong id="reasonLabel">Reason:</strong> <span id="reason">—</span></p>
+    <button type="button" onclick="history.back()" id="backButton">Back</button>
+    <script>
+      const dict = {
+        en: {
+          title: 'Access blocked',
+          subtitle: 'This page was blocked by parental control rules.',
+          url: 'URL:',
+          reason: 'Reason:',
+          back: 'Back'
+        },
+        ru: {
+          title: 'Доступ ограничен',
+          subtitle: 'Эта страница заблокирована правилами родительского контроля.',
+          url: 'URL:',
+          reason: 'Причина:',
+          back: 'Назад'
+        }
+      };
+
+      const params = new URLSearchParams(location.search);
+      const lang = params.get('lang') === 'ru' ? 'ru' : 'en';
+      const tr = dict[lang];
+
+      document.getElementById('title').textContent = tr.title;
+      document.getElementById('subtitle').textContent = tr.subtitle;
+      document.getElementById('urlLabel').textContent = tr.url;
+      document.getElementById('reasonLabel').textContent = tr.reason;
+      document.getElementById('backButton').textContent = tr.back;
+
+      const url = params.get('url') || 'unknown';
+      const reason = params.get('reason') || 'blocked';
+      document.getElementById('url').textContent = url;
+      document.getElementById('reason').textContent = reason;
+    </script>
+  </body>
+</html>
